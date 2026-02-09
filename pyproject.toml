@@ -1,0 +1,16 @@
+[project]
+name = "mcp-text-to-speech"
+version = "0.1.0"
+description = "MCP server that allows agents to talk to you via text-to-speech"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp[cli]>=1.0.0",
+]
+
+[project.scripts]
+mcp-text-to-speech = "mcp_text_to_speech.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
